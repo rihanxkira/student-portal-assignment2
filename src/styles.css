@@ -1,0 +1,429 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap");
+
+:root {
+  font-family: "DM Sans", sans-serif;
+  color: #172338;
+  background: #f5f7fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  font-optical-sizing: auto;
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+button,
+select {
+  font: inherit;
+}
+
+.app-shell {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+}
+
+.site-header {
+  height: 76px;
+  border-bottom: 1px solid #e8ecf3;
+  background: #fff;
+}
+
+.header-inner,
+.main-content,
+.site-footer {
+  width: min(1120px, calc(100% - 48px));
+  margin: 0 auto;
+}
+
+.header-inner {
+  display: flex;
+  height: 100%;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.brand-mark {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  border-radius: 12px;
+  background: #eaf0ff;
+  color: #4169e1;
+}
+
+.brand-mark svg {
+  width: 24px;
+  height: 24px;
+}
+
+.brand-name {
+  font-family: "Manrope", sans-serif;
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.brand-name span {
+  color: #4169e1;
+}
+
+.header-context {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #738096;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #42bd8b;
+  box-shadow: 0 0 0 3px #e6f7f0;
+}
+
+.main-content {
+  flex: 1;
+  padding: 60px 0 76px;
+}
+
+.intro {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: 36px;
+}
+
+.eyebrow {
+  margin: 0 0 12px;
+  color: #5879df;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+.intro h2 {
+  margin-bottom: 9px;
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(28px, 4vw, 36px);
+  font-weight: 800;
+  letter-spacing: -1.6px;
+}
+
+.intro-copy {
+  margin-bottom: 0;
+  color: #7d899d;
+  font-size: 14px;
+}
+
+.summary {
+  display: flex;
+  min-width: 94px;
+  flex-direction: column;
+  align-items: flex-end;
+  padding-bottom: 3px;
+}
+
+.summary-number {
+  color: #4169e1;
+  font-family: "Manrope", sans-serif;
+  font-size: 27px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.summary-label {
+  margin-top: 6px;
+  color: #8792a4;
+  font-size: 12px;
+}
+
+.directory-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.results-count {
+  margin: 0;
+  color: #8a95a7;
+  font-size: 13px;
+}
+
+.results-count strong {
+  color: #41506a;
+  font-weight: 700;
+}
+
+.sort-control {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #7b879a;
+  font-size: 12px;
+}
+
+.sort-control select {
+  min-width: 140px;
+  padding: 10px 32px 10px 12px;
+  border: 1px solid #e4e9f1;
+  border-radius: 9px;
+  outline: none;
+  background: #fff;
+  color: #3b4962;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.sort-control select:focus-visible {
+  border-color: #7893ed;
+  box-shadow: 0 0 0 3px #e9efff;
+}
+
+.student-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.student-card {
+  overflow: hidden;
+  border: 1px solid #e9edf4;
+  border-radius: 15px;
+  background: #fff;
+  box-shadow: 0 5px 20px rgb(34 54 92 / 3%);
+  transition: transform 160ms ease, box-shadow 160ms ease;
+}
+
+.student-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgb(34 54 92 / 9%);
+}
+
+.card-top {
+  display: flex;
+  height: 100px;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 18px 18px 0;
+  background: linear-gradient(115deg, #f0f4ff 0%, #f8f9ff 60%, #eef8f7 100%);
+}
+
+.student-photo {
+  width: 64px;
+  height: 64px;
+  border: 3px solid #fff;
+  border-radius: 50%;
+  background: #e1e7f4;
+  box-shadow: 0 3px 8px rgb(33 52 89 / 12%);
+  object-fit: cover;
+}
+
+.semester-badge {
+  padding: 7px 10px;
+  border: 1px solid rgb(255 255 255 / 90%);
+  border-radius: 20px;
+  background: rgb(255 255 255 / 80%);
+  color: #66748c;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.student-details {
+  padding: 14px 18px 19px;
+}
+
+.student-details h3 {
+  overflow: hidden;
+  margin: 0 0 4px;
+  font-family: "Manrope", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.roll-number {
+  margin-bottom: 19px;
+  color: #8b96a8;
+  font-size: 11px;
+}
+
+.department,
+.cgpa-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.detail-label {
+  color: #8994a6;
+  font-size: 11px;
+}
+
+.detail-value {
+  overflow: hidden;
+  color: #475570;
+  font-size: 11px;
+  font-weight: 600;
+  text-align: right;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.card-divider {
+  height: 1px;
+  margin: 16px 0 13px;
+  background: #eef0f5;
+}
+
+.cgpa-value {
+  color: #2f56c4;
+  font-family: "Manrope", sans-serif;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.cgpa-value small {
+  color: #98a2b3;
+  font-family: "DM Sans", sans-serif;
+  font-size: 10px;
+  font-weight: 500;
+}
+
+.cgpa-track {
+  height: 5px;
+  overflow: hidden;
+  margin-top: 10px;
+  border-radius: 5px;
+  background: #edf0f6;
+}
+
+.cgpa-track span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #6482e8, #42bd9a);
+}
+
+.site-footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 19px 0;
+  border-top: 1px solid #e8ecf3;
+  color: #9aa4b4;
+  font-size: 11px;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+@media (max-width: 800px) {
+  .student-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 540px) {
+  .header-inner,
+  .main-content,
+  .site-footer {
+    width: min(100% - 32px, 440px);
+  }
+
+  .main-content {
+    padding: 42px 0 56px;
+  }
+
+  .intro {
+    align-items: flex-start;
+    margin-bottom: 28px;
+  }
+
+  .summary {
+    min-width: 54px;
+  }
+
+  .intro-copy {
+    max-width: 250px;
+    line-height: 1.6;
+  }
+
+  .directory-toolbar {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 13px;
+  }
+
+  .student-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .student-card {
+    display: grid;
+    grid-template-columns: 82px 1fr;
+  }
+
+  .card-top {
+    height: 100%;
+    min-height: 100%;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 19px 8px;
+  }
+
+  .semester-badge {
+    display: none;
+  }
+
+  .student-details {
+    padding: 16px 14px;
+  }
+
+  .roll-number {
+    margin-bottom: 13px;
+  }
+
+  .card-divider {
+    margin: 12px 0 10px;
+  }
+
+  .site-footer {
+    flex-direction: column;
+    gap: 7px;
+  }
+}
